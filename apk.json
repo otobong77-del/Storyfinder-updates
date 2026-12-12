@@ -1,8 +1,8 @@
 {
-  "versionCode": 88,
-  "versionName": "1.0.88",
-  "size": 6938482,
-  "sha256": "8864c89f516f6c8e2cb6c95433dece9c770e13b3415cf0d77b514d4d5a68199c",
-  "url": "https://raw.githubusercontent.com/otobong77-del/Storyfinder-updates/v1.0.88/StoryFinder.apk",
-  "changelog": "v1.0.88: OceanofPDF recent-book multi-selector/RSS/sitemap parser fix, per-domain rate-limit & UA rotation hardening, CookieVault parity across 7 story sites."
+  "versionCode": 91,
+  "versionName": "1.0.91",
+  "size": 6938578,
+  "sha256": "acb42e1b1914cf933cf54b08fb5e1372b85798cecb002cba7b6c70b6a989e975",
+  "url": "https://raw.githubusercontent.com/otobong77-del/Storyfinder-updates/v1.0.91/StoryFinder.apk",
+  "changelog": "v1.0.91: Fixed Android 16 floating bottom bar (WindowInsets.CONSUMED in HomeActivity) and docked bottom bar 12dp cleanly above system navigation."
 }
