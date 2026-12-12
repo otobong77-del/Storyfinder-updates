@@ -1,8 +1,8 @@
 {
-  "versionCode": 91,
-  "versionName": "1.0.91",
-  "size": 6938578,
-  "sha256": "acb42e1b1914cf933cf54b08fb5e1372b85798cecb002cba7b6c70b6a989e975",
-  "url": "https://raw.githubusercontent.com/otobong77-del/Storyfinder-updates/v1.0.91/StoryFinder.apk",
-  "changelog": "v1.0.91: Fixed Android 16 floating bottom bar (WindowInsets.CONSUMED in HomeActivity) and docked bottom bar 12dp cleanly above system navigation."
+    "versionCode":  92,
+    "versionName":  "1.0.92",
+    "size":  6940338,
+    "sha256":  "24c0f48d8a60cf52cc43c58f7808fc0d0b7c4e89983b77228ded187cd8fcb3dc",
+    "url":  "https://raw.githubusercontent.com/otobong77-del/Storyfinder-updates/v1.0.92/StoryFinder.apk",
+    "changelog":  "v1.0.92: Registered startup IMPORTANCE_DEFAULT NotificationChannels (chapters \u0026 updates), one-time Android 13-16 POST_NOTIFICATIONS prompt, and Sync tab Enable / Manage notifications deep-link."
 }
